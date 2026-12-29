@@ -1,19 +1,34 @@
-<!doctype html>
-<html>
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<title>My static Space</title>
-		<link rel="stylesheet" href="style.css" />
-	</head>
-	<body>
-		<div class="card">
-			<h1>Welcome to your static Space!</h1>
-			<p>You can modify this app directly by editing <i>index.html</i> in the Files and versions tab.</p>
-			<p>
-				Also don't forget to check the
-				<a href="https://huggingface.co/docs/hub/spaces" target="_blank">Spaces documentation</a>.
-			</p>
-		</div>
-	</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABDO AI VIDEO STUDIO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">MADE BY ABDO SALHI 🇹🇳</div>
+  <span class="status">● AI STUDIO</span>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="tag">NEXT GENERATION AI</div>
+    <h1>ABDO <span>AI VIDEO</span><br>STUDIO</h1>
+    <p>Turn your imagination into cinematic videos.</p>
+
+    <div class="panel">
+      <label>DESCRIBE YOUR VIDEO</label>
+      <textarea id="prompt" placeholder="Describe the video you want to create..."></textarea>
+      <div class="duration">VIDEO DURATION <strong>5 SECONDS</strong></div>
+      <button id="generate">✦ GENERATE VIDEO</button>
+      <p id="message">Your creative studio is ready.</p>
+      <video id="preview" controls hidden></video>
+      <a id="download" hidden download="abdo-ai-video.mp4">DOWNLOAD MP4</a>
+    </div>
+  </section>
+</main>
+<footer>© 2026 ABDO SALHI — MADE IN TUNISIA 🇹🇳</footer>
+</body>
 </html>
